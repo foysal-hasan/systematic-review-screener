@@ -1,0 +1,11 @@
+{
+  "name": "Gardening and loneliness (synthetic example)",
+  "question": "Does gardening reduce loneliness in older adults?",
+  "include": [
+    "Participants are older adults (65 or over, retired, or living in a care home)",
+    "The intervention is gardening or plant care",
+    "Loneliness or social isolation is measured",
+    "The study has a comparison group"
+  ],
+  "exclude": ["The record is a protocol or opinion piece with no results"]
+}
