@@ -1,0 +1,13 @@
+nav{flex-wrap:wrap}
+.sheet{padding:18px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}.sheet h2{font-size:1.15rem}
+.abstract{white-space:pre-wrap;max-width:75ch;line-height:1.65}
+button.yes{background:#1f6b4a;border-color:#1f6b4a;color:#fff}button.yes:hover{background:#17523a}
+button.no{background:var(--bad);border-color:var(--bad);color:#fff}button.no:hover{background:#84191f}
+kbd{font:.78rem ui-monospace,Menlo,monospace;margin-left:8px;padding:0 5px;border:1px solid currentColor;border-radius:3px;opacity:.8}
+.criteria{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;border-top:1px solid var(--line)}.criteria ul{padding-left:20px;margin:0}
+.flow{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:10px 18px;margin:12px 0}
+.flow div{border:1px solid var(--line);border-left:4px solid var(--act);border-radius:5px;padding:10px 14px}.flow .side{border-left-color:var(--soft);background:#f5f7f9}
+.flow b{display:block;font-size:1.25rem;font-variant-numeric:tabular-nums}.flow ul{margin:6px 0 0;padding-left:18px;color:var(--soft);overflow-wrap:anywhere}
+.reasons input{width:auto;flex:1 1 200px}.block .row input{width:auto}progress{width:100%}
+.plain{list-style:none;padding:0}.problem{color:var(--warn)}
+@media(max-width:680px){.criteria,.flow{grid-template-columns:minmax(0,1fr)}nav a{padding:10px 9px}}
